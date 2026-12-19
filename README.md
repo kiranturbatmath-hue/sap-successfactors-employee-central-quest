@@ -1,10 +1,10 @@
-# EC Quest
+# SAP SuccessFactors Employee Central Quest
 
-**[Play the live game](https://ec-quest.kiran-turbatmath.chatgpt.site/) · [GitHub repository](https://github.com/kiranturbatmath-hue/ec-quest) · [Player guide](docs/player-guide.md) · [Developer guide](docs/development.md)**
+**[Play EC Quest](https://ec-quest.kiran-turbatmath.chatgpt.site/) · [GitHub repository](https://github.com/kiranturbatmath-hue/sap-successfactors-employee-central-quest) · [Player guide](docs/player-guide.md) · [Developer guide](docs/development.md)**
 
-Learn SAP SuccessFactors Employee Central by helping a fictional company, NovaCorp, replace its HR spreadsheets. Build an organization chart, hire an employee and find out why an approval went to the wrong manager.
+In EC Quest, you help a fictional company, NovaCorp, replace its HR spreadsheets. Build an organization chart, hire an employee and find out why an approval went to the wrong manager.
 
-The game runs in your browser. No sign-in, SAP tenant or paid service is required.
+Play **94 lessons across 13 levels** in your browser. No sign-in, SAP tenant or paid service is required.
 
 [![EC Quest’s illustrated journey map with 13 stops, the first level selected and a list of introductory lessons](docs/images/quest-map.jpg)](https://ec-quest.kiran-turbatmath.chatgpt.site/)
 
@@ -25,7 +25,7 @@ The sandbox discards your experiments when you leave. Regular progress stays in 
 
 ## What you can practice
 
-**94 lessons across 13 levels** take you through five stages in each lesson. Understand the concept, visualize the decision, experiment with settings, solve a challenge and test your build.
+Each lesson has five stages. Understand the concept, visualize the decision, experiment with settings, solve a challenge and test your build.
 
 | Levels | Topics | Example assignment |
 | --- | --- | --- |
@@ -43,8 +43,8 @@ Ten Studio workbenches share configuration data. The 13 boss missions test indiv
 Use **Node.js 24** and npm.
 
 ```sh
-git clone https://github.com/kiranturbatmath-hue/ec-quest.git
-cd ec-quest
+git clone https://github.com/kiranturbatmath-hue/sap-successfactors-employee-central-quest.git
+cd sap-successfactors-employee-central-quest
 npm ci
 npm run dev
 ```

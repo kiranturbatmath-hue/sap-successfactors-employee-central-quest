@@ -6,10 +6,10 @@
   "homepage": "https://ec-quest.kiran-turbatmath.chatgpt.site/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kiranturbatmath-hue/ec-quest.git"
+    "url": "git+https://github.com/kiranturbatmath-hue/sap-successfactors-employee-central-quest.git"
   },
   "bugs": {
-    "url": "https://github.com/kiranturbatmath-hue/ec-quest/issues"
+    "url": "https://github.com/kiranturbatmath-hue/sap-successfactors-employee-central-quest/issues"
   },
   "license": "UNLICENSED",
   "engines": {
