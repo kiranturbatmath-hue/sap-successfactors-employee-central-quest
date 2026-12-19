@@ -67,6 +67,14 @@ Use **Share** in the header or scan this code. It opens the public game without 
 
 [<img src="src/assets/ec-quest-qr.png" alt="QR code for the live EC Quest game" width="150">](https://ec-quest.kiran-turbatmath.chatgpt.site/)
 
+## Creator
+
+**Kiran Turbatmath** created EC Quest so learners can practice configuring SAP SuccessFactors Employee Central without needing an SAP tenant.
+
+[GitHub profile](https://github.com/kiranturbatmath-hue) · [Play EC Quest](https://ec-quest.kiran-turbatmath.chatgpt.site/)
+
+**AI-assisted development** included writing and testing the game code, drafting lesson scenarios and generating illustrations.
+
 ## Scope and attribution
 
 EC Quest is an independent educational simulation. It is unaffiliated with SAP SE and has no SAP endorsement. The fictional scenarios simplify configuration and approval behavior. In-game ranks do not confer SAP certification. Use fictional records only.
