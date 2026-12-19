@@ -1,0 +1,17 @@
+# Generated files
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.npmrc
+.DS_Store
+.vscode/
+.idea/
